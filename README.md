@@ -35,8 +35,7 @@ Se desarrollaron medidas iterativas para automatizar el cálculo por escenario:
 
 *	[DATASET EXCEL] https://docs.google.com/spreadsheets/d/169qnviPLi7rLBFSgRTfAb6KR8r9lA_nq/edit?usp=sharing&ouid=113044224735481592742&rtpof=true&sd=true
 *	[TABLERO INTERACTIVO]
-https://drive.google.com/file/d/1jx74HxxYQZplLUG7icThdoye-T8BTT1J/view?usp=sharing
-
+https://drive.google.com/file/d/1SMNsYQPI0DuJdqlYY80ONMlJmnATVceO/view?usp=sharing
 •	🎥 Video Demostrativo del Tablero (Pendiente de agregar enlace)
 •	📄 Reporte Técnico Consolidado: PROYECTO_FINAL_DATA_SCIENCE.pdf
 
