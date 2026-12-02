@@ -37,7 +37,7 @@ Se desarrollaron medidas iterativas para automatizar el cálculo por escenario:
 *	[TABLERO INTERACTIVO]
 https://drive.google.com/file/d/1GkLq6vPfZNlGVDe6Q9d7-mft9FI2zQst/view?usp=sharing
 
-•	📄 Reporte Técnico Consolidado: https://drive.google.com/file/d/1Sd5LHIvmXqKqjVx5nvxhJ-1_D-ku5pRH/view?usp=sharing
+•	📄 Reporte Técnico Consolidado: https://drive.google.com/file/d/166FjtmY-DOCh0kWC8wIQfeTzZr9X_a76/view?usp=sharing
 
 **Autora: Ana Belén Fierens Bayo**
 **Técnica Superior en Dietética & Estudiante de Ciencia de Datos e IA** 
