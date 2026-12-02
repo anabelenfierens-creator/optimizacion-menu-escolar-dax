@@ -35,7 +35,7 @@ Se desarrollaron medidas iterativas para automatizar el cálculo por escenario:
 
 *	[DATASET EXCEL] https://docs.google.com/spreadsheets/d/169qnviPLi7rLBFSgRTfAb6KR8r9lA_nq/edit?usp=sharing&ouid=113044224735481592742&rtpof=true&sd=true
 *	[TABLERO INTERACTIVO]
-https://drive.google.com/file/d/1SMNsYQPI0DuJdqlYY80ONMlJmnATVceO/view?usp=sharing
+https://drive.google.com/file/d/1GkLq6vPfZNlGVDe6Q9d7-mft9FI2zQst/view?usp=sharing
 
 •	📄 Reporte Técnico Consolidado: https://drive.google.com/file/d/1Sd5LHIvmXqKqjVx5nvxhJ-1_D-ku5pRH/view?usp=sharing
 
